@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.local-bin/
+.github_known_hosts
+
+# Runtime outputs
+results/
+save/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.log
+wer_*.txt
+
+# Local datasets and downloaded model caches
+LibriSpeech/
+LibriSpeechMix-main/
+.cache/
+wandb/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/

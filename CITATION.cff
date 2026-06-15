@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Scaling multi-speaker speech recognition with high-quality synthetic data"
+message: "If you use this code, please cite the associated paper."
+authors:
+  - family-names: Chan
+    given-names: Shao-Jung
+  - family-names: Lian
+    given-names: Kuang-Yow
+doi: 10.1016/j.csl.2026.101984
+date-released: 2026-03-24
